@@ -35,6 +35,8 @@
 
 对照阅读、Temporal 参照，以及 Windmill 信任中心的安全与合规摘记，见 [docs/research-notes.md](docs/research-notes.md)。这些是整理材料后的参照笔记，不是 Mindwill 的实测结论或已获得的认证。
 
+什么是 iPaaS、常见优势与用例，以及这些概念和本仓库 Mindwill 定位的对应关系，见 [docs/what-is-ipaas.md](docs/what-is-ipaas.md)。该文根据主人提供的 iPaaS 说明改写，不是已上线产品说明书，也不把原文中的 AWS 平台陈述写成 Mindwill 的能力。
+
 ## 来源
 
 - [Flows quickstart](https://www.windmill.dev/docs/getting_started/flows_quickstart)
